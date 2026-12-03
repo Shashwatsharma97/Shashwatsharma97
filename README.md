@@ -233,20 +233,20 @@ afterthought bolted on once something "works."
 ---
 
 <!-- CHESS:START -->
-### 🧩 Daily Chess Puzzle (~998 Elo)
+### 🧩 Daily Chess Puzzle (~986 Elo)
 
-**Mate in 1 · Endgame** &middot; **Black to move.** Which move is best?
+**Winning advantage · Opening** &middot; **Black to move.** Which move is best?
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Shashwatsharma97/Shashwatsharma97/main/chess/board.svg?v=1796158064463" alt="chess puzzle board" width="480" />
+<img src="https://raw.githubusercontent.com/Shashwatsharma97/Shashwatsharma97/main/chess/board.svg?v=1796263099150" alt="chess puzzle board" width="480" />
 </div>
 
 | Option | Move — click if you think this is it |
 |---|---|
-| **A** | [Qf5](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%206odpA%3A%20A&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
-| **B** | [Qxh2+](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%206odpA%3A%20B&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
-| **C** | [Qe1+](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%206odpA%3A%20C&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
-| **D** | [Qxa1#](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%206odpA%3A%20D&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
+| **A** | [Nxa2](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%20352he%3A%20A&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
+| **B** | [Nxd3](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%20352he%3A%20B&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
+| **C** | [Nxe4](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%20352he%3A%20C&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
+| **D** | [Bxf3](https://github.com/Shashwatsharma97/Shashwatsharma97/issues/new?title=puzzle%3A%20352he%3A%20D&body=Just%20click%20%22Submit%20new%20issue%22%20%E2%80%94%20nothing%20else%20needed.) |
 
 0 people have solved this one so far.
 
