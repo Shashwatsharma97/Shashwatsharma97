@@ -1,30 +1,30 @@
 {
-  "puzzleId": "5NLxB",
-  "fen": "r1r1b2k/pp6/1n2pNRp/3pP3/7P/8/1P3PP1/3R2K1 w - - 1 30",
-  "turn": "w",
-  "rating": 1027,
+  "puzzleId": "2a3jf",
+  "fen": "2B1r3/pb2B1bk/1pqP2p1/5p1p/8/1Q6/PP3PPP/R4RK1 b - - 0 23",
+  "turn": "b",
+  "rating": 978,
   "themeLabel": "Mate in 1 · Middlegame",
-  "correctUci": "g6g8",
+  "correctUci": "c6g2",
   "options": [
     {
       "letter": "A",
-      "uci": "d1d5",
-      "san": "Rxd5"
+      "uci": "g7b2",
+      "san": "Bxb2"
     },
     {
       "letter": "B",
-      "uci": "g6g8",
-      "san": "Rg8#"
+      "uci": "b7c8",
+      "san": "Bxc8"
     },
     {
       "letter": "C",
-      "uci": "g6h6",
-      "san": "Rxh6+"
+      "uci": "c6d6",
+      "san": "Qxd6"
     },
     {
       "letter": "D",
-      "uci": "f6d5",
-      "san": "Nxd5"
+      "uci": "c6g2",
+      "san": "Qxg2#"
     }
   ],
   "solvedBy": [],
