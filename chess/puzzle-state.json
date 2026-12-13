@@ -1,25 +1,25 @@
 {
-  "puzzleId": "2a3jf",
-  "fen": "2B1r3/pb2B1bk/1pqP2p1/5p1p/8/1Q6/PP3PPP/R4RK1 b - - 0 23",
+  "puzzleId": "33B9A",
+  "fen": "4Qrk1/pb1n2bp/1pq2pp1/8/3P1P2/2N4P/PP4P1/RNB1R1K1 b - - 0 18",
   "turn": "b",
-  "rating": 978,
+  "rating": 1024,
   "themeLabel": "Mate in 1 · Middlegame",
   "correctUci": "c6g2",
   "options": [
     {
       "letter": "A",
-      "uci": "g7b2",
-      "san": "Bxb2"
+      "uci": "f8e8",
+      "san": "Rxe8"
     },
     {
       "letter": "B",
-      "uci": "b7c8",
-      "san": "Bxc8"
+      "uci": "c6c3",
+      "san": "Qxc3"
     },
     {
       "letter": "C",
-      "uci": "c6d6",
-      "san": "Qxd6"
+      "uci": "c6f3",
+      "san": "Qf3"
     },
     {
       "letter": "D",
