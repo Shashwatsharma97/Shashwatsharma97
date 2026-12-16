@@ -1,30 +1,30 @@
 {
-  "puzzleId": "1cJlb",
-  "fen": "8/2p1kp1R/1p1p2B1/p2P4/PnP5/KP4P1/6r1/8 b - - 0 34",
+  "puzzleId": "352he",
+  "fen": "r2qkb1r/ppp2ppp/3p1n2/8/1n1PP1b1/3B1N2/PP1N1PPP/R1BQ1RK1 b kq - 4 9",
   "turn": "b",
-  "rating": 961,
-  "themeLabel": "Mate in 1 · Endgame",
-  "correctUci": "g2a2",
+  "rating": 986,
+  "themeLabel": "Winning advantage · Opening",
+  "correctUci": "b4d3",
   "options": [
     {
       "letter": "A",
-      "uci": "g2g3",
-      "san": "Rxg3"
+      "uci": "g4f3",
+      "san": "Bxf3"
     },
     {
       "letter": "B",
-      "uci": "b4c2",
-      "san": "Nc2+"
+      "uci": "f6e4",
+      "san": "Nxe4"
     },
     {
       "letter": "C",
-      "uci": "b4d5",
-      "san": "Nxd5"
+      "uci": "b4d3",
+      "san": "Nxd3"
     },
     {
       "letter": "D",
-      "uci": "g2a2",
-      "san": "Ra2#"
+      "uci": "b4a2",
+      "san": "Nxa2"
     }
   ],
   "solvedBy": [],
